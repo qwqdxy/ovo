@@ -16,19 +16,11 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - version: 5.15.158
-            tag: android14-5.15
-            patch-level: 2024-08
-            arch: aarch64
-          - version: 6.1.75
+          - version: 6.1.138
             tag: android14-6.1
-            patch-level: 2024-05
+            patch-level: 2025-09
             arch: aarch64
-          - version: 6.1.115
-            tag: android14-6.1
-            patch-level: 2024-11
-            arch: aarch64
-          
+
     steps:
       - name: Maximize build space
         uses: easimon/maximize-build-space@master
